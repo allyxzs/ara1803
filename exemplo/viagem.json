@@ -1,0 +1,32 @@
+{
+  "min_buffer_min": 15,
+  "legs": [
+    {
+      "train": "IC 721",
+      "from": "Alvorada",
+      "to": "Vale Verde",
+      "depart": "07:10",
+      "arrive": "09:05",
+      "distance_km": 210,
+      "platform": "3"
+    },
+    {
+      "train": "IC 845",
+      "from": "Vale Verde",
+      "to": "Porto Alto",
+      "depart": "09:35",
+      "arrive": "11:20",
+      "distance_km": 180,
+      "platform": "1"
+    },
+    {
+      "train": "RE 112",
+      "from": "Porto Alto",
+      "to": "Serra Clara",
+      "depart": "11:32",
+      "arrive": "13:05",
+      "distance_km": 150,
+      "platform": "5"
+    }
+  ]
+}
