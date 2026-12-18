@@ -1,0 +1,18 @@
+[package]
+name = "ara1803"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1803 Train Journey Planner - intercity legs and connection buffers, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1803"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1803"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
